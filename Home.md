@@ -1,5 +1,5 @@
 # GInSARCorW: GACOS InSAR Correction Workflow
-Generic Atmospheric Correction Online Service for InSAR (GACOS) is a online service which provide InSAR phase delay images of D-InSAR correction. It use GPS and atmospheric data for calculate delay due to instability. For more details about GACOS go through the [references](https://github.com/SubhadipDatta/GInSARCorW/wiki/Home/_edit#references). This is a workflow to use this data product for phase delay correction using this data.
+Generic Atmospheric Correction Online Service for InSAR (GACOS) is a online service which provide InSAR phase delay images of D-InSAR correction. It use GPS and atmospheric data for calculate delay due to instability. For more details about GACOS go through the [references](https://github.com/SubhadipDatta/GInSARCorW/wiki/Home/#references). This is a workflow to use this data product for phase delay correction using this data.
 ## User Guide
 **To install this package from R Studio:**\
 _**CRAN:**_ `install.packages("GInSARCorW")` or \
