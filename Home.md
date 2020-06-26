@@ -54,3 +54,6 @@ TO masked out areas with low coherence use this funtion.
  * Yu, C., Li, Z., and Penna, N. T. (2018), Interferometric synthetic aperture radar atmospheric correction using a GPS-based iterative tropospheric decomposition model, Re­mote Sens. En­v­i­ron., doi:10.​1016/​j.​rse.​2017.​10.​038. [link]
  * Yu, C., Penna, N. T., and Li, Z. (2017), Generation of real-time mode high-resolution water vapor fields from GPS observations, J. Geophys. Res. Atmos., 122, 2008–2025, doi:10.1002/2016JD025753. [Link]
  * https://cran.r-project.org/web/packages/GInSARCorW/GInSARCorW.pdf
+
+
+** If you found any bugs in this please write in the issues section.
